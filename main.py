@@ -12,7 +12,9 @@ import os
 # Four stars, not five: the complaints are real (rent paid in
 # slippers, late dinner, thunder barking dismissed as drama), but
 # the warm half of the bed settles it. Specific, dry, and the
-# verdict lands last like a real review.
+# verdict lands last like a real review. Revised after the first
+# local run: "one slipper a month" beats a vaguer rent joke, and
+# keeping the stars up front makes it read as a review at a glance.
 REVIEW = (
     "\u2605\u2605\u2605\u2605\u2606 Rent is one slipper a month, "
     "dinner's late, and my thunder barking gets called 'dramatic' "
